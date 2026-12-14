@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>皮特影视在线观看_高清影视资源免费看_皮特影视网</title>
+<meta name="description" content="皮特影视在线观看，汇集电影、电视剧、动漫与纪录片高清资源，提供流畅播放与专题推荐，随时随地畅享精彩视听。">
+<meta name="keywords" content="皮特影视在线观看,高清影视资源,电影电视剧在线播放,动漫纪录片">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="皮特影视在线观看_高清影视资源免费看_皮特影视网">
+<meta property="og:description" content="皮特影视在线观看，汇集电影、电视剧、动漫与纪录片高清资源，提供流畅播放与专题推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8a6bff;
+  --accent:#ff5d7a;
+  --ink:#16162b;
+  --ink-2:#3a3a55;
+  --muted:#6c6c86;
+  --line:#e4e2f2;
+  --bg:#f6f5fd;
+  --card:#ffffff;
+  --ok:#1f9d63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,28,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.1rem}
+button{font:inherit;cursor:pointer}
+
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部进度条 */
+#progress{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  z-index:999;transition:width .1s linear;
+}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.logo span{background:linear-gradient(135deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+.nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#ece9ff;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;line-height:1;
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#241c5c 0%,#4a2bd6 55%,#8a6bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,93,122,.42),transparent 55%);
+}
+.hero-inner{position:relative;z-index:1;padding:4.2rem 0 3.4rem;display:grid;gap:2rem;
+  grid-template-columns:1.05fr .95fr;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.65rem);line-height:1.28;margin:.4rem 0 1rem}
+.hero p{color:rgba(255,255,255,.86);max-width:34em;margin:0 0 1.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;
+  padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff8aa0);color:#fff;box-shadow:0 10px 24px rgba(255,93,122,.38)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:rgba(255,255,255,.8);padding-top:.7rem}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.stats div strong{display:block;font-size:1.35rem}
+.stats div span{font-size:.8rem;color:rgba(255,255,255,.72)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0}
+.section-head p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem}
+.tagline{color:var(--brand);font-size:.8rem;letter-spacing:2px;font-weight:700}
+
+/* 分类筛选 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.28)}
+
+/* 搜索 */
+.search-bar{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-bar input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;
+}
+.search-bar input:focus{outline:2px solid rgba(91,61,245,.35);border-color:var(--brand)}
+.search-hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 0}
+
+/* 影片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(215px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc8ff}
+.card-media{position:relative;overflow:hidden;background:#e9e6fb}
+.card-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;font-size:.72rem;padding:.16rem .55rem;
+  border-radius:8px;background:rgba(22,22,43,.72);color:#fff;backdrop-filter:blur(4px);
+}
+.card-body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card-body h3{font-size:1rem;margin:0;line-height:1.4}
+.card-body p{margin:0;font-size:.85rem;color:var(--muted);flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--muted)}
+.card-actions{display:flex;gap:.4rem;padding:0 .95rem .95rem}
+.mini{
+  flex:1;padding:.4rem .5rem;border-radius:9px;font-size:.8rem;
+  border:1px solid var(--line);background:#faf9ff;color:var(--ink-2);transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:#ffe9ee;border-color:#ffc2ce;color:#d62f52}
+.mini.saved{background:#eaf4ff;border-color:#bcd9ff;color:#1a5fd0}
+.empty{text-align:center;color:var(--muted);padding:2rem;font-size:.95rem}
+
+/* 优势栏目 */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ece9ff,#f7e9ff);font-size:1.2rem;margin-bottom:.7rem;
+}
+
+/* 专题图文 */
+.topic{display:grid;gap:1.4rem;grid-template-columns:1fr 1fr;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.5rem;margin-bottom:1.2rem}
+.topic:nth-child(even) .topic-media{order:2}
+.topic-media img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.topic h3{margin:.3rem 0 .6rem;font-size:1.15rem}
+.topic p{margin:0 0 .6rem;font-size:.92rem;color:var(--ink-2)}
+.topic ul{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1rem 1.1rem;font-weight:600;font-size:.97rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq[open] summary::after{content:"－"}
+.faq .faq-body{padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-2)}
+.faq summary:hover{background:#faf9ff}
+
+/* 投稿/表单区 */
+.panel{
+  background:linear-gradient(135deg,#1f1a55,#4630c9);color:#fff;
+  border-radius:22px;padding:2.2rem;display:grid;gap:1.4rem;grid-template-columns:1.1fr .9fr;
+  align-items:center;position:relative;overflow:hidden;
+}
+.panel::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 12%,rgba(255,93,122,.4),transparent 55%)}
+.panel > *{position:relative;z-index:1}
+.panel h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.2vw,1.75rem)}
+.panel p{margin:0;color:rgba(255,255,255,.85);font-size:.93rem}
+.panel-form{display:grid;gap:.7rem}
+.panel-form input{
+  padding:.7rem .95rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.panel-form input::placeholder{color:rgba(255,255,255,.65)}
+.panel-form input:focus{outline:2px solid rgba(255,255,255,.6);background:rgba(255,255,255,.2)}
+
+/* 页脚 */
+.site-footer{background:#15142b;color:#c9c7dd;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.3fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8f8dab;font-size:.82rem}
+
+/* 浮动按钮 & toast */
+.float-tools{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.55rem;z-index:90}
+.float-tools button{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  box-shadow:var(--shadow);font-size:1rem;color:var(--brand);transition:.2s;
+}
+.float-tools button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(22,22,43,.92);color:#fff;padding:.6rem 1.1rem;border-radius:11px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,18,45,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(440px,100%);
+  box-shadow:0 24px 60px rgba(20,18,45,.32);
+}
+.modal h3{margin:.2rem 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.modal .close{
+  background:var(--brand);color:#fff;border:none;border-radius:11px;padding:.6rem 1.2rem;font-weight:600;
+}
+
+/* 响应式 */
+@media (max-width:960px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .topic{grid-template-columns:1fr}
+  .topic:nth-child(even) .topic-media{order:0}
+  .panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;top:64px;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.15rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .nav-toggle{display:block}
+  section{padding:2.4rem 0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="皮特影视在线观看首页">
+      <span class="logo-mark">P</span>
+      <span>皮特影视在线观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#library">片库浏览</a>
+      <a href="#features">平台特色</a>
+      <a href="#topics">专题推荐</a>
+      <a href="#news">观影资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">高清 · 流畅 · 多端同步</span>
+        <h1 id="heroTitle">皮特影视在线观看，把好故事放在你看得到的地方</h1>
+        <p>从院线新片到经典剧集，从治愈系动漫到硬核纪录片，皮特影视在线观看为每一次观影准备清晰的画质、稳定的播放与用心的片单。打开就能看，片源持续更新，字幕与配音版本齐全。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#features">了解平台特色</a>
+        </div>
+        <div class="stats">
+          <div><strong>12,600+</strong><span>在架影视条目</span></div>
+          <div><strong>4K / HDR</strong><span>高清画质支持</span></div>
+          <div><strong>7×24h</strong><span>播放链路巡检</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与放映厅座位，皮特影视在线观看专题片单视觉" loading="lazy">
+        <figcaption>本周精选：光影主题片单 · 已更新 18 部</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">片库浏览</span>
+          <h2 id="libraryTitle">按类型找片，皮特影视在线观看片库导航</h2>
+          <p>点击标签筛选，或直接输入片名进行站内检索。</p>
+        </div>
+        <div class="filters" role="group" aria-label="片库类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+          <button class="chip" data-filter="drama" aria-pressed="false">剧集</button>
+          <button class="chip" data-filter="anime" aria-pressed="false">动漫</button>
+          <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="搜索片名，例如：星河 / 深海 / 长夜" aria-label="站内搜索片名">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前展示全部类型片单，共 12 部精选条目。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="movie" data-title="星河漫游者">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="星河漫游者科幻电影中的太空场景画面" loading="lazy">
+            <span class="badge">电影 · 科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>星河漫游者</h3>
+            <p>一支深空勘测队意外进入未知星域，用 118 分钟完成一场关于归途的推理。</p>
+            <div class="meta-row"><span>2026 · 118分钟</span><span>9.1 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>1284</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="长夜有灯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="长夜有灯剧集中夜色山峦与灯火氛围画面" loading="lazy">
+            <span class="badge">剧集 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜有灯</h3>
+            <p>十二集短剧，以小镇失窃案切入，讲一段被沉默包裹多年的家族往事。</p>
+            <div class="meta-row"><span>2026 · 全12集</span><span>8.8 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>962</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-title="风的形状">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=70" alt="风的形状动画电影中海岸与风浪的日系画面" loading="lazy">
+            <span class="badge">动漫 · 治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>风的形状</h3>
+            <p>手绘质感的青春成长动画，讲述少女在海岸小镇度过的一个夏天。</p>
+            <div class="meta-row"><span>2026 · 96分钟</span><span>9.0 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>1547</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="深海呼吸">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=600&q=70" alt="深海呼吸纪录片中海底生物与蓝色海水画面" loading="lazy">
+            <span class="badge">纪录片 · 自然</span>
+          </div>
+          <div class="card-body">
+            <h3>深海呼吸</h3>
+            <p>跟随科考船深入海沟，用三年时间记录一次罕见的深海生态变化。</p>
+            <div class="meta-row"><span>2025 · 4集</span><span>9.3 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>731</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-title="雨落时分">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=600&q=70" alt="雨落时分电影中雨夜窗玻璃与霓虹街景" loading="lazy">
+            <span class="badge">电影 · 爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>雨落时分</h3>
+            <p>两个在暴雨天错过的陌生人，用十年时间慢慢走近彼此的生活。</p>
+            <div class="meta-row"><span>2025 · 109分钟</span><span>8.6 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>1188</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="白塔纪事">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="白塔纪事剧集中晨雾笼罩的建筑与远山" loading="lazy">
+            <span class="badge">剧集 · 年代</span>
+          </div>
+          <div class="card-body">
+            <h3>白塔纪事</h3>
+            <p>跨越三十年的家族群像剧，呈现一座小城与三代的变迁。</p>
+            <div class="meta-row"><span>2025 · 全24集</span><span>8.9 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>845</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-title="机械之心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=600&q=70" alt="机械之心动画中机械结构与蓝紫色光效" loading="lazy">
+            <span class="badge">动漫 · 热血</span>
+          </div>
+          <div class="card-body">
+            <h3>机械之心</h3>
+            <p>学院少年与老式机甲并肩，在竞技联赛里找回被遗忘的信念。</p>
+            <div class="meta-row"><span>2026 · 全26集</span><span>8.7 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>1320</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="山野手艺人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="山野手艺人纪录片中山区村落与手作工坊场景" loading="lazy">
+            <span class="badge">纪录片 · 人文</span>
+          </div>
+          <div class="card-body">
+            <h3>山野手艺人</h3>
+            <p>记录六位手艺人一年四季的劳作，看传统技艺如何延续。</p>
+            <div class="meta-row"><span>2025 · 6集</span><span>9.1 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>603</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-title="第七号站台">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=600&q=70" alt="第七号站台电影中空旷火车站台与列车车窗" loading="lazy">
+            <span class="badge">电影 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号站台</h3>
+            <p>末班车晚点四十分钟，一位旅客发现站台时钟停在十年前。</p>
+            <div class="meta-row"><span>2025 · 112分钟</span><span>8.5 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>910</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="午后咖啡馆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=70" alt="午后咖啡馆剧集中阳光洒落的小店桌面与咖啡杯" loading="lazy">
+            <span class="badge">剧集 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>午后咖啡馆</h3>
+            <p>一间老店、五位常客，每集讲一个发生在下午三点的小故事。</p>
+            <div class="meta-row"><span>2026 · 全10集</span><span>8.9 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>1077</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-title="云上邮差">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="云上邮差动画中云海天空与飞行的邮差" loading="lazy">
+            <span class="badge">动漫 · 奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>云上邮差</h3>
+            <p>骑着风筝邮车的少年，把信送到云层之上的每一座小岛。</p>
+            <div class="meta-row"><span>2026 · 全13集</span><span>9.2 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>1465</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="城市夜行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=70" alt="城市夜行纪录片中都市夜景与灯光街道" loading="lazy">
+            <span class="badge">纪录片 · 城市</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜行</h3>
+            <p>凌晨两点的城市，仍有人在清扫、送餐、值守与等待天亮。</p>
+            <div class="meta-row"><span>2025 · 5集</span><span>8.8 分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button">♡ 喜欢 <b>688</b></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的片名，试着换一个关键词，或点击「全部」重新浏览皮特影视在线观看片库。</p>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="features" aria-labelledby="featuresTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">平台特色</span>
+          <h2 id="featuresTitle">为什么选择皮特影视在线观看</h2>
+          <p>把播放体验、片单组织与观看便利放在同一处。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>清晰画质自适应</h3>
+          <p>根据当前网络带宽自动匹配清晰度档位，从标清到 4K 逐级切换，减少等待与卡顿。播放器支持手动锁定画质，适合在移动网络与家庭宽带来回切换的观众。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">⟳</div>
+          <h3>观看进度云同步</h3>
+          <p>在手机看到一半的剧集，回到电脑可继续从上次停下的位置播放。收藏、喜欢与历史记录一并同步，皮特影视在线观看让你不必重看片头。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">☰</div>
+          <h3>片单化组织</h3>
+          <p>除类型、年份、地区外，还以主题片单方式组合内容，例如「适合雨天」「深夜短剧」「周末亲子」。少一些翻找，多一些直接进入故事的入口。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>字幕与配音版本</h3>
+          <p>外语片提供原声配中文字幕与中文配音两个版本，纪录片补充专业术语注释字幕。不同版本可在播放页直接切换，无须退出重新进入。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">⚑</div>
+          <h3>健康的家庭观看设置</h3>
+          <p>可设置观看时长提醒与内容分级标签，家长模式下自动过滤不适宜条目。提醒以轻提示方式出现，不打断正在进行的剧情。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>持续更新的编辑推荐</h3>
+          <p>每周由编辑撰写短评与片单说明，告诉你一部片子为什么值得点开。推荐理由写得具体，不夸大、不套话，帮助观众节省选择时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题推荐 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">专题推荐</span>
+          <h2 id="topicsTitle">编辑精选：这些片子值得留一个晚上</h2>
+          <p>三个主题方向，覆盖不同类型观众的观影需求。</p>
+        </div>
+      </div>
+
+      <article class="topic">
+        <div class="topic-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院座位与银幕光影，对应皮特影视在线观看深夜短剧专题" loading="lazy">
+        </div>
+        <div>
+          <h3>专题一：深夜短剧，两小时内看完一个故事</h3>
+          <p>适合在加完班之后、睡前之前打开的一组短剧与中长片。共同点是节奏紧凑、篇幅可控、结尾完整，不留下必须追更的悬念。该专题收录《长夜有灯》《午后咖啡馆》等共 14 部，全部支持倍速与字幕切换。</p>
+          <ul>
+            <li>单集时长集中在 8 至 25 分钟</li>
+            <li>每部作品均有编辑短评与适看提示</li>
+            <li>支持整季连续播放，自动跳过片头</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="topic">
+        <figure class="topic-media" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="晨雾山景与自然光线，对应皮特影视在线观看治愈系片单专题" loading="lazy">
+        </figure>
+        <div>
+          <h3>专题二：慢下来，治愈系动画与自然纪录片</h3>
+          <p>以手绘动画与自然纪录为主的舒缓片单。《风的形状》《云上邮差》《深海呼吸》三部分别从青春、奇幻与海洋的角度讲述「慢」的价值。专题内提供无跳转的连续播放列表，配乐与字幕排版经过单独调整，减少视觉干扰。</p>
+          <ul>
+            <li>适合家庭共同观看，分级标注清晰</li>
+            <li>自然纪录提供术语注释字幕版本</li>
+            <li>播放页默认关闭弹幕，可手动开启</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="topic">
+        <div class="topic-media">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市夜景灯光与街道，对应皮特影视在线观看悬疑推理片单" loading="lazy">
+        </div>
+        <div>
+          <h3>专题三：悬疑与科幻，线索藏在每一帧</h3>
+          <p>面向喜欢推理与硬核设定的观众。《星河漫游者》《第七号站台》《白塔纪事》三部作品在叙事结构上各具巧思：一个在星域里寻找归途，一个把时间压在站台时钟上，一个把线索埋在三十年的家族照片里。专题页附有观影顺序建议，避免剧透式推荐。</p>
+          <ul>
+            <li>提供不剧透的难度评级与线索提示</li>
+            <li>每部附时长与分段观看节点</li>
+            <li>支持观看后写下自己的推理记录</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 观影资讯 -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">观影资讯</span>
+          <h2 id="newsTitle">近期片单动态与更新说明</h2>
+          <p>片库每周更新，以下为本月的主要变化。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>12 月片库新增 86 部</h3>
+          <p>本月皮特影视在线观看新增电影 41 部、剧集 26 部、动漫 12 部、纪录片 7 部，其中 4K 版本占比约六成。新增条目均已完成字幕校对与播放链路测试。</p>
+        </article>
+        <article class="feature">
+          <h3>播放器加载速度优化</h3>
+          <p>本次调整默认缓冲策略，首帧出现时间平均缩短约 0.9 秒，弱网环境下的重试次数减少。若仍遇到卡顿，可在播放页手动切换至较低清晰度档位。</p>
+        </article>
+        <article class="feature">
+          <h3>专题页新增观影顺序建议</h3>
+          <p>悬疑类与多季剧集的专题页已标注推荐观看顺序，避免跳季造成理解断层。顺序建议由编辑参考官方播出节奏整理，并在专题说明中注明适用范围。</p>
+        </article>
+        <article class="feature">
+          <h3>收藏夹支持分类管理</h3>
+          <p>收藏的内容可按「待看」「重温」「与家人一起」自行归类，方便在片库变多之后仍能快速找到。分类入口位于个人中心的收藏页面右侧。</p>
+        </article>
+        <article class="feature">
+          <h3>字幕样式可自定义</h3>
+          <p>播放页字幕设置新增字号、背景透明度与描边强度三个选项，适配手机上观看的常见需求。设置会在当前设备上记住，下次播放自动应用。</p>
+        </article>
+        <article class="feature">
+          <h3>家长模式说明更清晰</h3>
+          <p>家长模式的开启方式与过滤范围已在帮助页补充说明，分级标签与内容提示的对应关系也有逐条解释，方便首次使用的观众快速理解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">常见问题</span>
+          <h2 id="faqTitle">关于皮特影视在线观看的常见疑问</h2>
+          <p>点击条目展开查看详细说明。</p>
+        </div>
+      </div>
+
+      <details class="faq" open>
+        <summary>为什么同一部片子有多个清晰度版本？</summary>
+        <div class="faq-body">同一部作品会根据带宽条件提供不同码率的版本。播放器默认自动选择，也可以在播放页右下角的清晰度菜单中手动指定。手动选择后，当前设备的默认档位会被记住。</div>
+      </details>
+      <details class="faq">
+        <summary>观看记录会同步到其他设备吗？</summary>
+        <div class="faq-body">会。登录同一账号后，观看进度、收藏与喜欢状态会同步到手机与电脑。若发现进度不同步，可先确认两台设备登录的是同一账号，再刷新播放页。</div>
+      </details>
+      <details class="faq">
+        <summary>字幕与配音版本如何切换？</summary>
+        <div class="faq-body">在播放页控制栏找到「版本」按钮，可在原声配中文字幕与中文配音之间切换。切换后播放位置保持不变，无需重新开始。</div>
+      </details>
+      <details class="faq">
+        <summary>家长模式会过滤哪些内容？</summary>
+        <div class="faq-body">开启后会依据内容分级标签隐藏不适宜条目，并对含惊悚、暴力元素的片段给出前置提示。过滤范围可在家长模式设置页中逐项调整。</div>
+      </details>
+      <details class="faq">
+        <summary>搜索不到想看的片子怎么办？</summary>
+        <div class="faq-body">可尝试输入更短的关键词或使用别名检索；若仍无结果，说明该条目暂未收录。片库每周更新，也可以在本页下方通过投稿入口提交片名建议。</div>
+      </details>
+      <details class="faq">
+        <summary>如何把片子分享给朋友？</summary>
+        <div class="faq-body">在播放页点击分享按钮，可复制专属链接或生成分享提示。对方打开链接后会直接定位到该作品页面，无需再手动搜索。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="panel">
+        <div>
+          <span class="tagline" style="color:#ffc2ce">投稿与反馈</span>
+          <h2 id="joinTitle">想推荐一部片子，或者告诉我们哪里还能更好</h2>
+          <p>皮特影视在线观看的片单需要观众一起参与。留下你的邮箱与片名建议，编辑会在核对后回复；如果遇到播放问题，也欢迎一并说明设备与网络情况。</p>
+        </div>
+        <form class="panel-form" id="joinForm">
+          <label for="joinEmail" style="font-size:.85rem;color:rgba(255,255,255,.8)">联系邮箱</label>
+          <input id="joinEmail" type="email" placeholder="name@example.com" required>
+          <label for="joinMsg" style="font-size:.85rem;color:rgba(255,255,255,.8)">片名或建议</label>
+          <input id="joinMsg" type="text" placeholder="例如：希望增加某部经典剧集" required>
+          <button class="btn btn-primary" type="submit">提交建议</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>皮特影视在线观看</h4>
+        <p style="margin:0;color:#a9a7c4">专注高清影视资源整理与流畅播放体验，覆盖电影、剧集、动漫与纪录片，为每一次观影提供清晰的选择。</p>
+      </div>
+      <div>
+        <h4>片库导航</h4>
+        <ul>
+          <li><a href="#library">热门片单</a></li>
+          <li><a href="#topics">编辑专题</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#features">平台特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <ul>
+          <li>内容分类与分级标注清晰</li>
+          <li>建议使用宽屏设备观看</li>
+          <li>站内片单每周更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 皮特影视在线观看 · 高清影视资源与专题片单</span>
+      <span>页面信息更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button type="button" id="copyBtn" aria-label="复制当前页面链接">🔗</button>
+  <button type="button" id="topBtn" aria-label="回到页面顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已准备好。</p>
+    <button class="close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+/* 顶部阅读进度 */
+const progress = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  progress.style.width = pct + '%';
+}, {passive:true});
+
+/* 移动端导航折叠 */
+const navToggle = document.getElementById('navToggle');
+const mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', () => {
+  const open = mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mainNav.classList.remove('open');
+  navToggle.setAttribute('aria-expanded','false');
+}));
+
+/* 卡片筛选 */
+const chips = document.querySelectorAll('.chip');
+const cards = Array.from(document.querySelectorAll('#cardGrid .card'));
+const searchInput = document.getElementById('searchInput');
+const searchBtn = document.getElementById('searchBtn');
+const searchHint = document.getElementById('searchHint');
+const emptyState = document.getElementById('emptyState');
+let activeFilter = 'all';
+
+function applyFilters(){
+  const kw = searchInput.value.trim().toLowerCase();
+  let visible = 0;
+  cards.forEach(card => {
+    const catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+    const name = (card.dataset.title || '').toLowerCase();
+    const textOk = !kw || name.includes(kw);
+    const show = catOk && textOk;
+    card.style.display = show ? '' : 'none';
+    if(show) visible++;
+  });
+  emptyState.hidden = visible !== 0;
+  const typeName = {all:'全部类型', movie:'电影', drama:'剧集', anime:'动漫', doc:'纪录片'}[activeFilter];
+  searchHint.textContent = kw
+    ? `关键词「${searchInput.value.trim()}」在${typeName}中共匹配 ${visible} 部作品。`
+    : `当前展示${typeName}片单，共 ${visible} 部精选条目。`;
+}
+
+chips.forEach(chip => {
+  chip.addEventListener('click', () => {
+    chips.forEach(c => c.setAttribute('aria-pressed','false'));
+    chip.setAttribute('aria-pressed','true');
+    activeFilter = chip.dataset.filter;
+    applyFilters();
+  });
+});
+searchBtn.addEventListener('click', applyFilters);
+searchInput.addEventListener('input', applyFilters);
+applyFilters();
+
+/* 点赞与收藏 */
+document.querySelectorAll('.like-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const b = btn.querySelector('b');
+    const liked = btn.classList.toggle('liked');
+    let n = parseInt(b.textContent, 10);
+    n += liked ? 1 : -1;
+    b.textContent = n;
+    btn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+  });
+});
+document.querySelectorAll('.save-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入收藏，稍后可在收藏夹查看' : '已取消收藏');
+  });
+});
+
+/* Toast */
+const toast = document.getElementById('toast');
+let toastTimer = null;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+}
+
+/* 复制链接 */
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  try{
+    await navigator.clipboard.writeText(location.href);
+    showToast('页面链接已复制');
+  }catch(e){
+    showToast('复制失败，请手动复制地址栏链接');
+  }
+});
+
+/* 回到顶部 */
+document.getElementById('topBtn').addEventListener('click', () => {
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+
+/* 弹窗 */
+const backdrop = document.getElementById('modalBackdrop');
+const modalTitle = document.getElementById('modalTitle');
+const modalText = document.getElementById('modalText');
+function openModal(title, text){
+  modalTitle.textContent = title;
+  modalText.textContent = text;
+  backdrop.classList.add('open');
+}
+document.getElementById('modalClose').addEventListener('click', () => backdrop.classList.remove('open'));
+backdrop.addEventListener('click', e => { if(e.target === backdrop) backdrop.classList.remove('open'); });
+document.addEventListener('keydown', e => { if(e.key === 'Escape') backdrop.classList.remove('open'); });
+
+/* 投稿表单 */
+document.getElementById('joinForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const email = document.getElementById('joinEmail').value.trim();
+  const msg = document.getElementById('joinMsg').value.trim();
+  openModal('提交成功', `已收到来自 ${email} 的片名建议「${msg}」，编辑核对后会在三个工作日内回复。`);
+  e.target.reset();
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "皮特影视在线观看",
+      "url": "#",
+      "description": "皮特影视在线观看，汇集电影、电视剧、动漫与纪录片高清资源，提供流畅播放与专题推荐。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "#library?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "皮特影视在线观看",
+      "description": "高清影视资源整理与在线播放平台",
+      "slogan": "把好故事放在你看得到的地方"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么同一部片子有多个清晰度版本？",
+          "acceptedAnswer": {"@type": "Answer", "text": "同一部作品会根据带宽条件提供不同码率的版本，播放器默认自动选择，也可手动指定清晰度。"}
+        },
+        {
+          "@type": "Question",
+          "name": "观看记录会同步到其他设备吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "登录同一账号后，观看进度、收藏与喜欢状态会同步到手机与电脑。"}
+        },
+        {
+          "@type": "Question",
+          "name": "字幕与配音版本如何切换？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在播放页控制栏的版本按钮中可切换原声配中文字幕与中文配音，播放位置保持不变。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+        </html>
